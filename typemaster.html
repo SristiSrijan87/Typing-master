@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+
+body{
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#e6f1ff;
+}
+
+
+.landing{
+  text-align:center;
+}
+
+.landing h1{
+  font-size:70px;
+  color:#4392ac;
+  text-shadow:0 0 20px #438d94;
+}
+
+.landing p{
+  margin:20px 0 40px;
+  color:#9fb3c8;
+  font-size:22px;
+}
+
+button{
+  padding:15px 35px;
+  font-size:22px;
+  border:none;
+  border-radius:15px;
+  cursor:pointer;
+  background:linear-gradient(135deg,#6ce7ec,#5288b1);
+  box-shadow:0 0 20px rgba(0,255,156,0.7);
+}
+
+
+.box{
+  display:none;
+  width:650px;
+  padding:30px;
+  background:#0b1d26;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 30px rgba(0,245,255,0.2);
+}
+
+.timer{
+  font-size:60px;
+  color:#00f5ff;
+}
+
+.words{
+  font-size:26px;
+  margin-top:25px;
+  padding:25px;
+  border-radius:16px;
+  background:rgba(255,255,255,0.05);
+  line-height:1.7;
+  color:#9fb3c8;
+}
+
+
+.active{
+  border-bottom:3px solid #00f5ff;
+  animation:blink 1s infinite;
+}
+@keyframes blink{
+  50%{opacity:0.3}
+}
+
+
+.screen{
+  display:none;
+  position:absolute;
+  background:#0b1d26;
+  padding:35px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 30px rgba(0,245,255,0.4);
+} </style>
+</head>
+<body>
+    
+
+
+
+<div class="landing">
+  <h1>Typing Master</h1>
+  <p>Test your speed & accuracy</p>
+  <button id="startBtn">Start Test</button>
+</div>
+
+
+<div class="box">
+  <div class="timer">20</div>
+  <div class="words"></div>
+</div>
+
+
+<div class="screen">
+  <h2>Your Result</h2>
+  <p class="result-text"></p>
+</div>
+
+
+
+<script src="typemaster.js"></script>
+
+</body>
+</html>
